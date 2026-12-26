@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TCK-1041",
+    "titulo": "Disco cheio na VM de aplicacao em producao",
+    "descricao": "A aplicacao web parou de gravar logs e retorna erro 500 apos alerta de disco cheio no servidor vm-app-02. Contato tecnico: usuario.teste@empresa.exemplo. Ao testar acesso foi colada por engano senha=TesteFake!2026 no relato.",
+    "ativo": "vm-app-02.lab.internal",
+    "solicitante": "Ana Ribeiro",
+    "logs_anexos": "df -h: /dev/sda1 50G 50G 0 100% /\nOSError: [Errno 28] No space left on device"
+  },
+  {
+    "id": "TCK-1042",
+    "titulo": "VPN caindo a cada poucos minutos em trabalho remoto",
+    "descricao": "Desde ontem a VPN corporativa fica desconectando durante chamadas e acesso aos compartilhamentos internos. Preciso reconectar manualmente varias vezes por hora.",
+    "ativo": "nb-remote-14",
+    "solicitante": "Bruno Costa",
+    "logs_anexos": "client.log: TLS handshake keepalive timeout after 60s; restarting tunnel"
+  },
+  {
+    "id": "TCK-1043",
+    "titulo": "Conta bloqueada no Active Directory",
+    "descricao": "Nao consigo acessar o notebook nem os sistemas internos apos trocar a senha na semana passada. A tela exibe mensagem de conta bloqueada.",
+    "ativo": "",
+    "solicitante": "Carla Mendes",
+    "logs_anexos": ""
+  },
+  {
+    "id": "TCK-1044",
+    "titulo": "Certificado expirado no portal interno",
+    "descricao": "Todos os usuarios estao vendo aviso de seguranca ao abrir o portal interno via HTTPS. A equipe nao consegue registrar pedidos.",
+    "ativo": "portal.lab.internal",
+    "solicitante": "Diego Ferreira",
+    "logs_anexos": "Browser error: NET::ERR_CERT_DATE_INVALID (notAfter=2026-12-20T23:59:59Z)"
+  },
+  {
+    "id": "TCK-1045",
+    "titulo": "Lentidao severa no ERP durante fechamento financeiro",
+    "descricao": "O modulo de faturamento e emissao de nota fiscal no ERP esta levando mais de 40 segundos para carregar cada tela desde as 09h. Varios usuarios do setor financeiro reportaram o mesmo problema.",
+    "ativo": "erp-srv-01.lab.internal",
+    "solicitante": "Fernanda Lima",
+    "logs_anexos": "app.log: query timeout after 35s on billing_batch"
+  }
+]
